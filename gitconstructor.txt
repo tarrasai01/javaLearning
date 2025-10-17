@@ -1,0 +1,34 @@
+//create a java appln where we need to satisify this at all levels//
+import java.util.*;
+class A
+{
+	static Scanner sc=new Scanner(System.in);
+	int a=sc.nextInt();
+	int m1(long a)
+	{
+		System.out.println(a);
+		System.out.println(this.a);
+		return sc.nextInt();
+	}
+	float m1(double a)
+	{	
+		
+		System.out.println(a);
+		System.out.println(this.a);
+		return sc.nextInt();
+	}
+	A(Boolean a)
+	{
+		System.out.println(a);
+		
+	}
+	A(long a)
+	{
+		this(sc.nextBoolean());
+		System.out.println(a);
+	}
+	public static void main(String[] args)
+	{
+		A obj=new A(sc.nextLong());
+		System.out.println(obj.m1(sc.nextDouble()));
+	}
